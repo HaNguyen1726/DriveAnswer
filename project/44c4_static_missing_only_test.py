@@ -1,13 +1,4 @@
 #!/usr/bin/env python3
-"""
-44c4_static_missing_only_test.py
-
-Fast diagnostic for exactly the cases that were previously skipped:
-QF_MAP_RELATION and QF_SPATIAL_RELATION.
-
-No Qwen inference. It exercises the same 44c4 graph recovery,
-observation recovery, and filesystem image resolution used by the benchmark.
-"""
 
 from __future__ import annotations
 

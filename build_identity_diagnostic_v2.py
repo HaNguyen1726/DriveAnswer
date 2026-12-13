@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Generate a review-only, three-condition identity-persistence diagnostic."""
 import argparse
 import csv
 import hashlib

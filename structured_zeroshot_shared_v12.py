@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Frozen-test structured zero-shot inference. No gold passed to model. Requires original v11 runners on HPC."""
 import argparse, importlib.util, json, re, time, traceback
 from pathlib import Path
 

@@ -1,12 +1,4 @@
 #!/usr/bin/env python3
-"""DriveAnswer six-family metadata-only shortcut test.
-
-Fits Random Forest classifiers on the PREDEFINED train split and evaluates on
-PREDEFINED validation scenes. Never reads images, answers, actor boxes, gold
-reasoning, condition labels as features, or frozen test data.
-
-This detects potential metadata shortcuts, NOT whether Gemma actually uses them.
-"""
 import argparse
 import json
 import re

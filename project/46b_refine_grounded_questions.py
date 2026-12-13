@@ -1,17 +1,4 @@
 #!/usr/bin/env python3
-"""
-46b_refine_grounded_questions.py
-
-Patch over 46_refine_grounded_questions.py.
-
-Correction:
-- Referential reliability, not semantic class, determines target eligibility.
-- Static entities such as bicycle racks, buildings, poles, cones, barriers,
-  entrances, pillars, vegetation, etc. are valid if sufficiently visible and
-  uniquely referable.
-- Family preservation means preserving the same target entity/entities and the
-  same family-level task, not preserving legacy wording like "road user".
-"""
 
 from __future__ import annotations
 

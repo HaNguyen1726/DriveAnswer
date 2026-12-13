@@ -1,18 +1,4 @@
 #!/usr/bin/env python3
-"""
-43_reconcile_and_complete_mini_v4.py
-
-Correction to V3: do NOT exclude a record merely because its case_id begins
-with L3AUDIT_. Some valid benchmark sequence records were deliberately derived
-from an L3 audit anchor and retain that identifier (notably QF_RELATIVE_MOTION).
-
-A record is calibration-only only when its current family payload itself is
-not a complete benchmark instance.
-
-Run:
-  cd ~/Desktop/nuscenes/driveanswer_world_truth_completion
-  python 43_reconcile_and_complete_mini_v4.py
-"""
 
 from __future__ import annotations
 import argparse, csv, json, re
@@ -164,7 +150,6 @@ def calibration_only(r,f):
         # Aggregate L3 relation audit without actual sequence input.
         return not actual_sequence(c)
     if f==DECISION:
-        # Single L3-audit decision placeholders are calibration assets;
         # proper decision candidates are separately rebuilt as sequences.
         return case_id(r).upper().startswith("L3AUDIT_") and not actual_sequence(c)
     return False

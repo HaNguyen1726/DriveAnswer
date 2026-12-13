@@ -1,31 +1,4 @@
 #!/usr/bin/env python3
-"""
-52b_freeze_nondecision_global_split.py
-
-Targeted, leakage-safe freeze for CURRENT non-decision families.
-
-Goals:
-- Preserve existing V4 few-shot/gold assignments whenever possible.
-- Add only Stage-48 QF_TEMPORAL_RELATION_CHANGE.
-- Do NOT modify decision or map observations.
-- Canonicalize leakage at SCENE level using nuScenes sample->scene mapping.
-- Refuse to write if existing V4 few-shot/gold already overlap by canonical scene.
-- Refuse to invent scene groups when no sample token can be recovered.
-- Select temporal few-shot examples only from scenes absent from existing gold.
-- Put remaining temporal cases into gold only if their scenes are absent from all few-shot scenes.
-- Keep Stage-48 spatial untouched because those 8 case IDs are already represented in V4.
-
-Default is read-only preflight. Use --write only after preflight passes.
-
-Outputs with --write:
-  driveanswer_stage52b_nondecision_freeze/
-    fewshot_frozen_v5_nondecision.jsonl
-    gold_frozen_v5_nondecision.jsonl
-    temporal_fewshot_added.jsonl
-    temporal_gold_added.jsonl
-    excluded_due_to_scene_leakage.jsonl
-    split_manifest.json
-"""
 
 from __future__ import annotations
 

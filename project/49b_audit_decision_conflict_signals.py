@@ -1,30 +1,4 @@
 #!/usr/bin/env python3
-"""
-49b_audit_decision_conflict_signals.py
-
-DriveAnswer Stage 49B
----------------------
-Sanity-audits Stage-49A privileged decision evidence before assigning
-PROCEED / SLOW / STOP / DEFER.
-
-Why this stage exists:
-The raw 49A longitudinal TTC is mathematically valid only for agents whose
-motion is meaningfully aligned with the ego corridor. Side/crossing agents can
-produce extremely small longitudinal TTC values even when longitudinal TTC is
-not the right conflict measure.
-
-49B therefore computes two safer, interpretable signals:
-1. corridor-gated longitudinal TTC
-2. 2-D closest-point-of-approach (CPA): time-to-CPA and distance-at-CPA
-
-NO final driving labels are assigned here.
-
-Outputs:
-  driveanswer_stage49b_decision_signal_audit/
-    audited_decision_evidence.jsonl
-    decision_signal_summary.csv
-    stage49b_summary.json
-"""
 
 from __future__ import annotations
 

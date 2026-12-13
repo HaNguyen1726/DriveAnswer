@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Frozen seven-family Gemma grounded-answer evaluator, inference-only.
-
-Run from ~/DriveAnswer, with train_tracked_gemma_smoke_v12.py and the original
-Gemma six-family trainer available. Saves predictions for re-scoring; does not
-train or modify the adapter. Reference labels are used strictly AFTER inference.
-Provisional actor IoU is NOT a measure of causal evidence accuracy.
-"""
 import argparse, json, os, math
 from pathlib import Path
 from collections import Counter, defaultdict

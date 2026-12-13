@@ -1,30 +1,4 @@
 #!/usr/bin/env python3
-"""
-51c_smoke_test_decision_qwen.py
-
-Targeted Qwen smoke test for Stage-51 decision observation packages.
-
-Purpose:
-- Test ONLY a tiny representative subset before any full 82-case run.
-- Validate the actual serialized Stage-51 fields again.
-- Validate image files again.
-- Send the exact intended model-visible observation package to Qwen.
-- Confirm JSON response parsing.
-- Save raw answers and request metadata.
-- DO NOT score decision accuracy because Stage-51 reference_answer is UNRESOLVED.
-
-Default subset:
-  1 CAM_FRONT
-  1 CAM_BACK
-  1 CAM_BACK_RIGHT
-  1 CAM_FRONT_RIGHT
-
-Outputs:
-  driveanswer_stage51_decision_observations/qwen_smoke/
-    smoke_predictions.jsonl
-    smoke_raw_answers.jsonl
-    smoke_summary.json
-"""
 
 from __future__ import annotations
 

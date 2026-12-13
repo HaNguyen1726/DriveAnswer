@@ -1,38 +1,4 @@
 #!/usr/bin/env python3
-"""
-53c_build_full_methodology_hpc_bundle.py
-
-Build a SAFE DriveAnswer HPC migration bundle.
-
-Philosophy
-----------
-Preserve essentially the entire methodological/code state of the project so the
-full nuScenes run does not require rediscovering mini-era fixes.
-
-INCLUDE:
-- all DriveAnswer Python source files (recursively)
-- common.py / common/ helpers
-- configs and small text documentation
-- small review/calibration/audit/freeze/manifest/summary artifacts
-- recovered legacy scripts such as 43_reconcile_and_complete_mini_v2.py
-- a tiny regression-reference set from existing graph outputs when available
-- environment snapshot and bundle manifest
-
-EXCLUDE:
-- nuScenes images/data
-- external_models/
-- Senna / OmniDrive model repos
-- venvs / caches / git
-- checkpoints / model weights
-- large image/overlay/HTML asset collections
-- large generated graph/output directories except a few tiny regression samples
-- benchmark raw image packages
-
-Default is PRECHECK ONLY.
-Use --write only after reviewing the inclusion/exclusion summary.
-
-This script never deletes or modifies the source project.
-"""
 
 from __future__ import annotations
 

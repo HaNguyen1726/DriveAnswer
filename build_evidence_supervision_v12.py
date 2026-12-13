@@ -1,13 +1,4 @@
 #!/usr/bin/env python3
-"""DriveAnswer v1.2: auditable evidence-candidate supervision for seven families.
-
-Uses only already-merged TRAIN/VAL grounded pairs. Never opens the frozen test set.
-It DOES NOT claim camera projections prove visibility or reasoning. It separates:
-  * candidate observations containing projected/constructed actor boxes
-  * candidate evidence groups which meet minimal temporal/cross-view coverage
-  * verified answer sufficiency (not established by this script)
-No free-text reasoning or missing-evidence rationale is invented.
-"""
 import argparse
 import json
 import math

@@ -1,14 +1,4 @@
 #!/usr/bin/env python3
-"""Merge seven-family DriveAnswer grounding *candidates* for train/val.
-
-Inputs are the already generated with_motion structured candidates and the
-Decision projections. This script NEVER opens test data or turns projections
-into verified visibility, evidence sufficiency, or reasoning explanations.
-
-Produces validated train/val pair manifests, supervised-instance manifests,
-coverage audit, and a small smoke selection. Strong boxes are used only if
-coordinates and supplied-observation identity can be checked.
-"""
 import argparse
 import json
 import math

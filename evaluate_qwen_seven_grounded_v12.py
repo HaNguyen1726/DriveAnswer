@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""Frozen seven-family Qwen tracked-grounding evaluation for the trained adapter.
-Use identical Qwen chat prompt/processor to seven-family Qwen training.
-Outputs immutable raw JSON predictions and strict answer/abstention scores;
-no evidence-fidelity claims from provisional actor boxes.
-"""
 import argparse,json,os
 from pathlib import Path
 from collections import defaultdict,Counter

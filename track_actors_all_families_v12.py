@@ -1,14 +1,4 @@
 #!/usr/bin/env python3
-"""DriveAnswer v1.2: extend TRAIN/VAL actor box candidates through supplied nuScenes frames.
-
-No test access. Matches construction boxes to nuScenes instance IDs by exact-image
-2D projected-box IoU, requires unambiguous matches; projects only into images
-already present in the strong/weak pair. Existing labels are not overwritten.
-All outputs are *geometric candidates*, NOT verified visibility/causal evidence.
-
-Run: python track_actors_all_families_v12.py --limit 10 --out .../tracking_preview
-Then run without --limit with a fresh --out.
-"""
 import argparse
 import json
 import math

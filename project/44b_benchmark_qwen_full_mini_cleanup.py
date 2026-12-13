@@ -1,41 +1,4 @@
 #!/usr/bin/env python3
-"""
-44b_benchmark_qwen_full_mini_cleanup.py
-
-Cleanup runner for DriveAnswer mini.
-
-This WRAPS the existing 44_benchmark_qwen_full_mini.py and fixes the issues
-found in the first full run:
-
-1. Reconstructs missing static spatial/map images from Stage-1 graphs.
-2. Adds non-answer-leaking referent hints (entity category / ego / map layer)
-   so "referenced road user" questions are actually groundable.
-3. Adds point grounding in addition to box grounding:
-      - correct view/frame
-      - point-in-gold-box accuracy
-      - box IoU / IoU@0.5
-4. Reports metric COVERAGE explicitly.
-5. Does NOT fabricate fact-level gold support states. If V4 does not serialize
-   them, support-state macro-F1 remains N/A with coverage=0.
-6. Does NOT silently promote PROVISIONALLY_SUFFICIENT to final gold.
-   Provisional sufficiency is reported separately as secondary coverage.
-7. Excludes truly non-groundable static cases from model scoring with a clear
-   INPUT_NOT_GROUNDABLE error instead of silently scoring an undefined query.
-
-Requirement:
-  44_benchmark_qwen_full_mini.py must be in the same project directory.
-
-Run smoke test:
-  python 44b_benchmark_qwen_full_mini_cleanup.py \
-    --endpoint http://127.0.0.1:8000/v1 \
-    --model Qwen/Qwen3-VL-4B-Instruct \
-    --limit 8
-
-Full:
-  python 44b_benchmark_qwen_full_mini_cleanup.py \
-    --endpoint http://127.0.0.1:8000/v1 \
-    --model Qwen/Qwen3-VL-4B-Instruct
-"""
 
 from __future__ import annotations
 

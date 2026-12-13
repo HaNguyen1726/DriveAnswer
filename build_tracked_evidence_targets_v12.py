@@ -1,10 +1,4 @@
 #!/usr/bin/env python3
-"""Join tracked geometry to seven-family TRAIN/VAL pairs, with explicit evidence masks.
-
-Actor boxes/indices are GEOMETRIC CANDIDATES, not verified causal evidence.
-The sole supervised observation set is named actor_observation_candidates; no
-causal evidence or free-text reasoning is supervised. Never reads frozen test.
-"""
 import argparse, json, math, copy
 from pathlib import Path
 from collections import Counter, defaultdict

@@ -1,27 +1,5 @@
 #!/usr/bin/env python3
 
-"""
-DriveAnswer: zero-shot Qwen expert-capacity demonstration.
-
-Tests whether Qwen3-VL can perform, WITHOUT seeing human labels:
-
-1. Referring-expression / question generation
-2. Required-evidence identification
-3. Evidence-presence assessment
-4. Sufficiency assessment
-5. Answerability / abstention decision
-6. Failure-mode identification
-
-The script creates:
-    qwen_expert_capacity_demo/
-        qwen_expert_capacity_results.json
-        qwen_expert_capacity_results.jsonl
-        qwen_expert_capacity_demo.html
-
-Expected runtime:
-    local vLLM OpenAI-compatible server
-    model: Qwen/Qwen3-VL-4B-Instruct
-"""
 
 from __future__ import annotations
 

@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""Exploratory identity decision-only LoRA. Candidate labels are not human gold."""
 import argparse, hashlib, json, os, random, shutil, time, zipfile
 from pathlib import Path
 from collections import Counter, defaultdict

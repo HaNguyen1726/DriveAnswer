@@ -1,22 +1,4 @@
 #!/usr/bin/env python3
-"""
-52f_test_graph_id_as_sample_token.py
-
-Target ONLY the 19 records still unresolved after Stage 52D.
-
-Observation from Stage 52E:
-All 19 remaining MAP/SPATIAL records have:
-    source_record.candidate.raw_record.graph_id = "graph:<32hex>"
-
-This script tests whether that <32hex> is an actual nuScenes sample_token.
-
-It does NOT modify any split.
-
-Expected:
-  targeted unresolved records: 19
-  graph_id sample-token resolved: 19
-  unresolved: 0
-"""
 
 from __future__ import annotations
 

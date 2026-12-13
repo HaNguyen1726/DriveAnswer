@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""Score existing Qwen frozen-test structured outputs without claiming unverified causal evidence.
-
-Box IoU is evaluated ONLY against exactly aligned provisional gold boxes. Unscorable
-rows are reported separately; missing gold is never counted as failure or success.
-"""
 import argparse, json, math
 from collections import Counter, defaultdict
 from pathlib import Path

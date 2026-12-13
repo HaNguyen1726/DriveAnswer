@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Qwen3-VL-8B seven-family grounded-answer LoRA training.
-
-Runs either a 14-pair smoke or full 13,575-pair train epoch. No test access.
-Uses same tracked target JSON as Gemma; boxes are provisional geometry, causal
-reasoning/evidence never supervised. Output directories non-overwriting.
-The Qwen multimodal batching path MUST pass the smoke test before full use.
-"""
 import os, argparse, json, random, time, shutil
 from pathlib import Path
 from collections import defaultdict,Counter
@@ -44,7 +37,6 @@ def messages(row,answer=None):
 
 def batch_one(processor,row,answer,max_side):
     imgs=common.load_images(row,max_side)
-    # The Qwen native processor accepts image placeholders from its chat template
     # and a parallel list of image tensors. No gold labels in the user message.
     prefix=processor.apply_chat_template(messages(row),tokenize=False,add_generation_prompt=True)
     full=processor.apply_chat_template(messages(row,answer),tokenize=False,add_generation_prompt=False)

@@ -1,15 +1,4 @@
 #!/usr/bin/env python3
-"""
-44c5_make_provisional_usable_split.py
-
-Build a provisional benchmark split containing:
-  1. every original V4 READY case outside QF_MAP_RELATION/QF_SPATIAL_RELATION;
-  2. only the static MAP/SPATIAL cases that are currently model-input-groundable
-     under the repaired 44c4 evaluator.
-
-The frozen few-shot file is copied unchanged. The benchmark runner will continue
-to remove frozen few-shot cases from evaluation in the normal way.
-"""
 
 from __future__ import annotations
 

@@ -1,12 +1,4 @@
 #!/usr/bin/env python3
-"""Seven-family DriveAnswer v1.2 matched-pair full *grounded-answer* Gemma LoRA.
-
-Train only on merged TRAIN pairs. Grounding boxes are geometric candidates,
-not visually verified evidence; no causal evidence/rationale supervision.
-Resumable checkpoints at optimizer-step boundaries. No frozen-test access.
-This script imports the successfully smoked helper functions and the original
-Gemma batching module, preserving image preprocessing and prompt masking.
-"""
 import argparse
 import json
 import os

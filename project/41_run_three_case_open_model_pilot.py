@@ -1,41 +1,4 @@
 #!/usr/bin/env python3
-"""
-DriveAnswer three-case open-model pilot, driver-style benchmark.
-
-Each evaluated model receives ONLY:
-  1) the benchmark-visible images,
-  2) the actual human-validated benchmark question,
-  3) the allowed answer choices.
-
-Gold answers, human sufficiency labels, annotator notes, track IDs, and other
-privileged annotations are never included in the model prompt.
-
-Qwen runs directly through a local OpenAI-compatible vLLM server.
-
-Senna and OmniDrive run through native adapters. Their adapters receive the
-same sanitized benchmark input JSON containing only:
-    case_id, family, benchmark_question, answer_choices, images
-and must write a prediction JSON with:
-    {"answer": "...", "reason": "...", "raw_output": "..."}
-
-Usage
------
-Prepare:
-    python 41_run_three_case_open_model_pilot.py --prepare
-
-Qwen, one family at a time:
-    python 41_run_three_case_open_model_pilot.py --run qwen --family temporal
-    python 41_run_three_case_open_model_pilot.py --run qwen --family cross_view
-    python 41_run_three_case_open_model_pilot.py --run qwen --family decision
-
-Senna:
-    export SENNA_ADAPTER="conda run -n senna python adapters/run_senna_driveanswer.py"
-    python 41_run_three_case_open_model_pilot.py --run senna --family temporal
-
-OmniDrive:
-    export OMNIDRIVE_ADAPTER="conda run -n omnidrive python adapters/run_omnidrive_driveanswer.py"
-    python 41_run_three_case_open_model_pilot.py --run omnidrive --family temporal
-"""
 
 from __future__ import annotations
 

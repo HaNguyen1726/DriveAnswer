@@ -1,23 +1,4 @@
 #!/usr/bin/env python3
-"""
-53_build_hpc_migration_bundle.py
-
-Run this on the LOCAL DriveAnswer project before moving to HPC.
-
-Default behavior is PRELIGHT ONLY:
-- inspect the actual project tree
-- locate known authoritative scripts
-- discover likely core graph/L1-L3/candidate scripts
-- list small calibration/review artifacts
-- flag missing known scripts
-- write nothing
-
-Use --write only after reviewing the preflight.
-
-The output ZIP contains code/config/small validation metadata only.
-It intentionally excludes nuScenes images, venvs, model weights, giant outputs,
-overlays, caches and old reconciliation directories.
-"""
 
 from __future__ import annotations
 

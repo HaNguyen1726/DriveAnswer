@@ -1,33 +1,4 @@
 #!/usr/bin/env python3
-"""
-49a_extract_privileged_decision_evidence.py
-
-DriveAnswer Stage 49A
----------------------
-Extracts privileged, deterministic decision evidence for the Stage-48
-decision-question candidates.
-
-This script DOES NOT assign PROCEED/SLOW/STOP/DEFER yet.
-
-Why:
-- We first inspect the actual distribution of distances, relative motion,
-  corridor occupancy, and conflict times.
-- Then Stage 49B can calibrate explicit thresholds from the dataset rather
-  than inventing ad-hoc decision rules.
-
-Decision-time convention:
-- The five frames are chronological.
-- The driving action is defined at the LAST frame.
-- Earlier frames provide temporal history.
-- This avoids using post-decision/future frames as evidence.
-
-Outputs:
-  driveanswer_stage49a_decision_evidence/
-    decision_evidence.jsonl
-    decision_agent_evidence.csv
-    decision_case_summary.csv
-    stage49a_summary.json
-"""
 
 from __future__ import annotations
 

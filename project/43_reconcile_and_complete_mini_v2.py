@@ -1,39 +1,4 @@
 #!/usr/bin/env python3
-"""
-43_reconcile_and_complete_mini_v2.py
-
-Schema-correct reconciliation for the DriveAnswer nuScenes-mini benchmark.
-
-Important corrections from v1
------------------------------
-1. Preserve the REAL question subfamily. Do not collapse:
-      QF_RELATIVE_MOTION
-      QF_PAIRWISE_DISTANCE_CHANGE
-      QF_TEMPORAL_RELATION_PERSISTENCE
-      QF_TEMPORAL_RELATION_TRANSITION
-   into generic motion/temporal labels.
-2. Accept the calibrated pipeline's explicit `reference_answer` /
-   `automatic_answer` when present, before trying to re-derive an answer.
-3. Read the actual visibility fields used by the calibrated temporal pipeline:
-      pixel_height
-      visible_fraction_estimate
-      boundary_clipped
-      observability
-      entity_role
-      timestep_index
-4. Apply family-specific foreground/visibility eligibility:
-      - temporal relation: both endpoints must be visually usable at the
-        evidence-critical timesteps;
-      - persistence: both endpoints must remain usable throughout;
-      - temporal/cross-view recovery: require a genuine weak->strong contrast.
-5. Layer-3 visibility remains eligibility/triage only. It never directly
-   creates the final sufficiency label.
-6. Existing decision cases are routed for regeneration as temporal sequences.
-
-Run:
-    cd ~/Desktop/nuscenes/driveanswer_world_truth_completion
-    python 43_reconcile_and_complete_mini_v2.py
-"""
 
 from __future__ import annotations
 

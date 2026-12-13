@@ -1,10 +1,4 @@
 #!/usr/bin/env python3
-"""Conservative DriveAnswer train/val grounding target extraction.
-
-Uses construction boxes only if their source frame exactly matches an
-observation provided to the model. Never reads frozen test or test gold.
-Does not invent temporal support, weak visible targets or reasoning chains.
-"""
 import argparse
 import json
 from collections import Counter, defaultdict

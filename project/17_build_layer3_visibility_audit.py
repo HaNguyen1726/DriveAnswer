@@ -1,28 +1,4 @@
 #!/usr/bin/env python3
-"""
-Build a Layer-3 visibility-audit HTML notebook for DriveAnswer.
-
-Purpose
--------
-Audit whether metadata-derived observation labels such as OBSERVABLE actually
-match what is visible in the camera image. This stage should be completed before
-constructing new Layer-4 answerable/abstention-balanced samples.
-
-Inputs
-------
-- Stage-I/Layer-3 graph JSON files.
-- nuScenes image root.
-
-Outputs
--------
-DriveAnswer_Layer3_Visibility_Audit/
-    Layer3_Visibility_Audit.html
-    layer3_visibility_audit_manifest.jsonl
-    layer3_visibility_audit_summary.json
-    assets/*.jpg
-
-The HTML stores review decisions in browser localStorage and exports a JSON file.
-"""
 
 from __future__ import annotations
 

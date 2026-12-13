@@ -1,13 +1,4 @@
 #!/usr/bin/env python3
-"""Seven-family DriveAnswer Gemma tracked-geometric-grounding smoke trainer.
-
-CRITICAL: This is NOT full reasoning supervision. The merged manifests do not
-provide verified evidence rationales, so no reasoning/evidence loss is trained.
-Strong: semantic answer + benchmark sufficiency + candidate visible actor boxes.
-Weak: ABSTAIN + benchmark insufficiency; NO negative grounding assertion.
-Input: raw images, camera labels and question only (NO hidden annotations).
-Outputs isolated from earlier Gemma/Qwen runs.
-"""
 import os
 from pathlib import Path
 CACHE = Path('/tmp') / os.environ.get('USER','driveanswer') / 'gemma_grounded_v12'

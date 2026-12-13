@@ -1,32 +1,4 @@
 #!/usr/bin/env python3
-"""
-50_benchmark_stage48_temporal_zero_shot.py
-
-Benchmarks the 62 frozen Stage-48 temporal-relation cases now.
-
-Uses:
-  driveanswer_stage48_question_freeze/temporal_gold_candidates.jsonl
-
-Model-visible input:
-  - only the two comparison camera frames selected by the construction pipeline
-  - refined question
-  - answer choices CHANGED / UNCHANGED / ABSTAIN
-
-Hidden from model:
-  - reference answer
-  - graph/world truth
-  - construction ROI crops
-  - verifier/generator metadata
-  - support/sufficiency labels
-
-Outputs:
-  qwen_stage48_temporal_benchmark/
-    predictions.jsonl
-    raw_answers.jsonl
-    failures.jsonl
-    failure_cases.csv
-    metrics.json
-"""
 
 from __future__ import annotations
 

@@ -1,18 +1,4 @@
 #!/usr/bin/env python3
-"""
-53b_inspect_core_pipeline_candidates.py
-
-Read-only targeted inspection of likely DriveAnswer core pipeline scripts found
-by the Stage 53 migration preflight.
-
-Purpose:
-- Inspect ONLY likely core Layer 1-3 / eligibility / current-generation scripts.
-- Exclude external_models and benchmark/debug-only files.
-- Print docstrings, local imports, argparse options, and referenced project paths.
-- Build a compact dependency/input-output audit before packaging.
-
-No files are moved or modified.
-"""
 
 from __future__ import annotations
 

@@ -1,26 +1,4 @@
 #!/usr/bin/env python3
-"""
-49c_propose_decision_labels.py
-
-DriveAnswer Stage 49C
----------------------
-Produces PHYSICS-INFORMED PROPOSED decision labels from the audited Stage-49B
-signals. These are NOT promoted to final gold automatically.
-
-Labels:
-  STOP    : immediate/near-term conflict inside a physically meaningful
-            stopping envelope.
-  SLOW    : meaningful but non-immediate conflict.
-  PROCEED : no material conflict under the audited signals.
-  REVIEW  : competing/edge-case signals that should be checked before gold.
-
-Important:
-- Qwen is never used.
-- Raw ungated TTC is never used.
-- Thresholds are explicit and serialized with every case.
-- This stage does not use DEFER as a driving-action proxy. DEFER should remain
-  an evidence-sufficiency outcome, not a substitute for uncertain world truth.
-"""
 
 from __future__ import annotations
 

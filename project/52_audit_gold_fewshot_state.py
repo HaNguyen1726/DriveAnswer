@@ -1,31 +1,4 @@
 #!/usr/bin/env python3
-"""
-52_audit_gold_fewshot_state.py
-
-Read-only audit of the CURRENT DriveAnswer non-decision gold/few-shot state.
-
-This script does not generate questions, change labels, select new examples,
-or run a model. It first inspects the actual serialized files/field names and
-then reports:
-
-1. Existing V4 READY / few-shot / gold files and exact family counts.
-2. Case-ID overlap between few-shot and gold.
-3. Leakage-group overlap between few-shot and gold.
-4. Missing question/reference/sufficiency/answerability/leakage fields.
-5. Stage-48 frozen spatial and temporal candidates, including their actual keys.
-6. Whether Stage-48 candidates are already represented in V4 splits.
-7. A compact inventory showing which non-decision families are:
-      - split-ready now,
-      - gold-only / needs few-shot split,
-      - missing final sufficiency/answerability,
-      - observation-not-ready (map is reported, not modified).
-
-No writes except a JSON audit report.
-
-Run:
-  cd ~/Desktop/nuscenes/driveanswer_world_truth_completion
-  python 52_audit_gold_fewshot_state.py
-"""
 
 from __future__ import annotations
 

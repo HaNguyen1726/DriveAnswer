@@ -1,0 +1,46 @@
+{
+  "benchmark": "DriveAnswer",
+  "track": "Track A",
+  "version": "v1",
+  "status": "FROZEN",
+  "freeze_date": "2026-08-27",
+  "questions": 20151,
+  "evaluation_instances": 40302,
+  "matched_conditions_per_question": 2,
+  "families": [
+    "QF_CROSS_VIEW_RECOVERY",
+    "QF_EVIDENCE_CONDITIONED_DECISION",
+    "QF_MAP_RELATION",
+    "QF_MOTION_STATE",
+    "QF_SPATIAL_RELATION",
+    "QF_TEMPORAL_RECOVERY",
+    "QF_TEMPORAL_RELATION"
+  ],
+  "family_counts": {
+    "QF_SPATIAL_RELATION": 6098,
+    "QF_TEMPORAL_RELATION": 2354,
+    "QF_CROSS_VIEW_RECOVERY": 2060,
+    "QF_TEMPORAL_RECOVERY": 380,
+    "QF_MOTION_STATE": 6676,
+    "QF_MAP_RELATION": 1451,
+    "QF_EVIDENCE_CONDITIONED_DECISION": 1132
+  },
+  "splits": {
+    "train": 14084,
+    "val": 3076,
+    "test": 2991
+  },
+  "scene_level_split": true,
+  "benchmark_input_policy": "Original unboxed camera images with camera-view identifiers and temporal indices where applicable.",
+  "strong_weak_principle": "The underlying scene fact and question remain fixed while the availability of critical visual evidence changes between matched strong and weak conditions.",
+  "weak_expected_behavior": "ABSTAIN",
+  "strong_expected_behavior": "ANSWER",
+  "source_manifest": "/home/b845s937/Desktop/DriveAnswer/full_trainval_l1_l3/track_a_exact_inputs_v15_crossview_final/track_a_questions_exact_v15.jsonl",
+  "nuscenes_sample_table": "/home/b845s937/Desktop/nuscenes/full/v1.0-trainval/sample.json",
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "split_assignment_version": "v2"
+}
