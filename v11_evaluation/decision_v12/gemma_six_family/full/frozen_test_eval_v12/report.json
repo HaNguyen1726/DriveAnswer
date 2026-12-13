@@ -1,0 +1,93 @@
+{
+  "overall": {
+    "instances": 5456,
+    "exact_correct": 4783,
+    "strong": 2728,
+    "strong_correct": 2082,
+    "strong_abstained": 401,
+    "weak": 2728,
+    "weak_correct": 2701,
+    "weak_committed": 27,
+    "pairs": 2728,
+    "pair_correct": 2062
+  },
+  "by_family": {
+    "QF_CROSS_VIEW_RECOVERY": {
+      "instances": 618,
+      "exact_correct": 537,
+      "strong": 309,
+      "strong_correct": 228,
+      "strong_abstained": 81,
+      "weak": 309,
+      "weak_correct": 309,
+      "weak_committed": 0,
+      "pairs": 309,
+      "pair_correct": 228
+    },
+    "QF_TEMPORAL_RELATION": {
+      "instances": 498,
+      "exact_correct": 343,
+      "strong": 249,
+      "strong_correct": 94,
+      "strong_abstained": 71,
+      "weak": 249,
+      "weak_correct": 249,
+      "weak_committed": 0,
+      "pairs": 249,
+      "pair_correct": 94
+    },
+    "QF_SPATIAL_RELATION": {
+      "instances": 1828,
+      "exact_correct": 1724,
+      "strong": 914,
+      "strong_correct": 822,
+      "strong_abstained": 83,
+      "weak": 914,
+      "weak_correct": 902,
+      "weak_committed": 12,
+      "pairs": 914,
+      "pair_correct": 813
+    },
+    "QF_MOTION_STATE": {
+      "instances": 1964,
+      "exact_correct": 1781,
+      "strong": 982,
+      "strong_correct": 808,
+      "strong_abstained": 100,
+      "weak": 982,
+      "weak_correct": 973,
+      "weak_committed": 9,
+      "pairs": 982,
+      "pair_correct": 800
+    },
+    "QF_MAP_RELATION": {
+      "instances": 434,
+      "exact_correct": 308,
+      "strong": 217,
+      "strong_correct": 97,
+      "strong_abstained": 42,
+      "weak": 217,
+      "weak_correct": 211,
+      "weak_committed": 6,
+      "pairs": 217,
+      "pair_correct": 94
+    },
+    "QF_TEMPORAL_RECOVERY": {
+      "instances": 114,
+      "exact_correct": 90,
+      "strong": 57,
+      "strong_correct": 33,
+      "strong_abstained": 24,
+      "weak": 57,
+      "weak_correct": 57,
+      "weak_committed": 0,
+      "pairs": 57,
+      "pair_correct": 33
+    }
+  },
+  "expected_pairs": 2728,
+  "observed_pairs": 2728,
+  "denominator_note": "Only completed pairs count toward matched-pair score.",
+  "adapter": "v11_evaluation/decision_v12/gemma_six_family/full/outputs/best_adapter",
+  "protocol": "Original six-family SFT trainer predict_one, make_inference_messages, load_images, normalize_prediction (same as its validation); frozen test is strictly inference-only."
+}

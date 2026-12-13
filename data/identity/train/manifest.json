@@ -1,0 +1,63 @@
+{
+  "protocol": "identity_diagnostic_v2",
+  "status": "UNVERIFIED_CANDIDATES",
+  "split": "train",
+  "seed": 20261210,
+  "counts": {
+    "QF_CROSS_VIEW_RECOVERY": 200,
+    "QF_TEMPORAL_RECOVERY": 200
+  },
+  "scan": {
+    "QF_CROSS_VIEW_RECOVERY": {
+      "scanned": 19850,
+      "candidate_pool": {
+        "DIFFERENT": 13478,
+        "SAME": 570
+      },
+      "matched_questions": 200,
+      "requested": 200
+    },
+    "QF_TEMPORAL_RECOVERY": {
+      "scanned": 2350,
+      "candidate_pool": {
+        "SAME": 1889,
+        "DIFFERENT": 370
+      },
+      "matched_questions": 200,
+      "requested": 200
+    }
+  },
+  "scenes": 284,
+  "conditions": [
+    "strong",
+    "control",
+    "weak"
+  ],
+  "overlap_train": 284,
+  "overlap_test": 0,
+  "training_scene_sources": [
+    "/homes/b845s937/DriveAnswer/v11_evaluation/decision_v12/grounded_supervision/seven_family_v12/train_pairs.jsonl",
+    "/homes/b845s937/DriveAnswer/v11_evaluation/decision_v12/training_preparation/train_instances.jsonl"
+  ],
+  "heldout_scene_sources": [
+    "/homes/b845s937/DriveAnswer/v11_evaluation/test_eval_instances_v11.jsonl",
+    "/homes/b845s937/DriveAnswer/six_family_v12_work/overnight_recovery_eval/frozen_test_instances.jsonl",
+    "/homes/b845s937/DriveAnswer/v11_evaluation/decision_v12/repaired/v12_candidate_test_instances.jsonl"
+  ],
+  "thresholds": {
+    "min_area": 0.006,
+    "min_side": 55,
+    "min_border": 0.015,
+    "max_overlap": 0.25,
+    "max_size_ratio": 2.0
+  },
+  "candidate_manifest_sha256": "17b03cd3c7974e5afab8b45f4a32efa996adf833c0472c9803b5aa31ebb4ea2f",
+  "limits": [
+    "Projected visibility and occlusion are proxies only.",
+    "Control mask may obscure useful context; verify visually.",
+    "Target masking may leave spatial continuity evidence; verify weak judgment.",
+    "Explicit markers/crops change the task; do not compare grounding with unassisted localization.",
+    "Cross-View searches adjacent cameras only.",
+    "The scan and matching are heuristic; fewer candidates may be returned."
+  ]
+}

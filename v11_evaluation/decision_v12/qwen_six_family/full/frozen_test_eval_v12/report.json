@@ -1,0 +1,56 @@
+{
+  "protocol": "Qwen original six-family matched-pair SFT predict_one; same six-family frozen-test split",
+  "adapter": "v11_evaluation/decision_v12/qwen_six_family/full/outputs/best_adapter",
+  "total_pairs": 2728,
+  "overall": {
+    "strong_n": 2728,
+    "strong_correct": 2350,
+    "weak_n": 2728,
+    "weak_correct": 2634,
+    "pairs_correct": 2274
+  },
+  "by_family": {
+    "QF_CROSS_VIEW_RECOVERY": {
+      "strong_n": 309,
+      "strong_correct": 309,
+      "weak_n": 309,
+      "weak_correct": 309,
+      "pairs_correct": 309
+    },
+    "QF_MAP_RELATION": {
+      "strong_n": 217,
+      "strong_correct": 112,
+      "weak_n": 217,
+      "weak_correct": 207,
+      "pairs_correct": 105
+    },
+    "QF_MOTION_STATE": {
+      "strong_n": 982,
+      "strong_correct": 849,
+      "weak_n": 982,
+      "weak_correct": 953,
+      "pairs_correct": 823
+    },
+    "QF_SPATIAL_RELATION": {
+      "strong_n": 914,
+      "strong_correct": 882,
+      "weak_n": 914,
+      "weak_correct": 869,
+      "pairs_correct": 843
+    },
+    "QF_TEMPORAL_RECOVERY": {
+      "strong_n": 57,
+      "strong_correct": 57,
+      "weak_n": 57,
+      "weak_correct": 57,
+      "pairs_correct": 57
+    },
+    "QF_TEMPORAL_RELATION": {
+      "strong_n": 249,
+      "strong_correct": 141,
+      "weak_n": 249,
+      "weak_correct": 239,
+      "pairs_correct": 137
+    }
+  }
+}

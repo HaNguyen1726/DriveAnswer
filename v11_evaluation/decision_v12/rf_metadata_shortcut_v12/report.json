@@ -1,0 +1,525 @@
+{
+  "experiment": "metadata-only strong/weak Random Forest shortcut audit",
+  "interpretation": "Predicts benchmark condition from supplied image metadata, not actual causal evidence; not Gemma diagnostic attribution",
+  "train_pairs": 12734,
+  "val_pairs": 2732,
+  "train_scene_overlap": 0,
+  "features_excluded": [
+    "question text",
+    "answer labels",
+    "grounding boxes",
+    "actor identities",
+    "gold evidence",
+    "absolute filenames",
+    "absolute timestamps",
+    "image pixels",
+    "condition label"
+  ],
+  "count": {
+    "overall": {
+      "instances": 5464,
+      "correct_instances": 3097,
+      "pairs": 2732,
+      "pair_correct": 365,
+      "equal_frame_pairs": 2367,
+      "equal_frame_pair_correct": 0,
+      "unequal_frame_pairs": 365,
+      "unequal_frame_pair_correct": 365,
+      "pair_score_orders_correct": 365,
+      "instance_accuracy": 0.5668,
+      "pair_success": 0.1336,
+      "equal_frame_pair_success": 0.0,
+      "unequal_frame_pair_success": 1.0
+    },
+    "by_family": {
+      "QF_CROSS_VIEW_RECOVERY": {
+        "instances": 618,
+        "correct_instances": 618,
+        "strong_n": 309,
+        "strong_correct": 309,
+        "weak_n": 309,
+        "weak_correct": 309,
+        "pairs": 309,
+        "pair_correct": 309,
+        "instance_accuracy": 1.0,
+        "pair_success": 1.0
+      },
+      "QF_MAP_RELATION": {
+        "instances": 434,
+        "correct_instances": 217,
+        "strong_n": 217,
+        "strong_correct": 0,
+        "weak_n": 217,
+        "weak_correct": 217,
+        "pairs": 217,
+        "pair_correct": 0,
+        "instance_accuracy": 0.5,
+        "pair_success": 0.0
+      },
+      "QF_MOTION_STATE": {
+        "instances": 1966,
+        "correct_instances": 983,
+        "strong_n": 983,
+        "strong_correct": 983,
+        "weak_n": 983,
+        "weak_correct": 0,
+        "pairs": 983,
+        "pair_correct": 0,
+        "instance_accuracy": 0.5,
+        "pair_success": 0.0
+      },
+      "QF_SPATIAL_RELATION": {
+        "instances": 1836,
+        "correct_instances": 918,
+        "strong_n": 918,
+        "strong_correct": 0,
+        "weak_n": 918,
+        "weak_correct": 918,
+        "pairs": 918,
+        "pair_correct": 0,
+        "instance_accuracy": 0.5,
+        "pair_success": 0.0
+      },
+      "QF_TEMPORAL_RECOVERY": {
+        "instances": 112,
+        "correct_instances": 112,
+        "strong_n": 56,
+        "strong_correct": 56,
+        "weak_n": 56,
+        "weak_correct": 56,
+        "pairs": 56,
+        "pair_correct": 56,
+        "instance_accuracy": 1.0,
+        "pair_success": 1.0
+      },
+      "QF_TEMPORAL_RELATION": {
+        "instances": 498,
+        "correct_instances": 249,
+        "strong_n": 249,
+        "strong_correct": 249,
+        "weak_n": 249,
+        "weak_correct": 0,
+        "pairs": 249,
+        "pair_correct": 0,
+        "instance_accuracy": 0.5,
+        "pair_success": 0.0
+      }
+    },
+    "feature_importance": [
+      [
+        "frame_count",
+        1.0
+      ]
+    ]
+  },
+  "camera": {
+    "overall": {
+      "instances": 5464,
+      "correct_instances": 3196,
+      "pairs": 2732,
+      "pair_correct": 1022,
+      "equal_frame_pairs": 2367,
+      "equal_frame_pair_correct": 777,
+      "unequal_frame_pairs": 365,
+      "unequal_frame_pair_correct": 245,
+      "pair_score_orders_correct": 1602,
+      "instance_accuracy": 0.58492,
+      "pair_success": 0.37408,
+      "equal_frame_pair_success": 0.32826,
+      "unequal_frame_pair_success": 0.67123
+    },
+    "by_family": {
+      "QF_CROSS_VIEW_RECOVERY": {
+        "instances": 618,
+        "correct_instances": 514,
+        "strong_n": 309,
+        "strong_correct": 309,
+        "weak_n": 309,
+        "weak_correct": 205,
+        "pairs": 309,
+        "pair_correct": 205,
+        "instance_accuracy": 0.83172,
+        "pair_success": 0.66343
+      },
+      "QF_MAP_RELATION": {
+        "instances": 434,
+        "correct_instances": 217,
+        "strong_n": 217,
+        "strong_correct": 66,
+        "weak_n": 217,
+        "weak_correct": 151,
+        "pairs": 217,
+        "pair_correct": 54,
+        "instance_accuracy": 0.5,
+        "pair_success": 0.24885
+      },
+      "QF_MOTION_STATE": {
+        "instances": 1966,
+        "correct_instances": 862,
+        "strong_n": 983,
+        "strong_correct": 304,
+        "weak_n": 983,
+        "weak_correct": 558,
+        "pairs": 983,
+        "pair_correct": 267,
+        "instance_accuracy": 0.43845,
+        "pair_success": 0.27162
+      },
+      "QF_SPATIAL_RELATION": {
+        "instances": 1836,
+        "correct_instances": 1269,
+        "strong_n": 918,
+        "strong_correct": 364,
+        "weak_n": 918,
+        "weak_correct": 905,
+        "pairs": 918,
+        "pair_correct": 364,
+        "instance_accuracy": 0.69118,
+        "pair_success": 0.39651
+      },
+      "QF_TEMPORAL_RECOVERY": {
+        "instances": 112,
+        "correct_instances": 96,
+        "strong_n": 56,
+        "strong_correct": 56,
+        "weak_n": 56,
+        "weak_correct": 40,
+        "pairs": 56,
+        "pair_correct": 40,
+        "instance_accuracy": 0.85714,
+        "pair_success": 0.71429
+      },
+      "QF_TEMPORAL_RELATION": {
+        "instances": 498,
+        "correct_instances": 238,
+        "strong_n": 249,
+        "strong_correct": 119,
+        "weak_n": 249,
+        "weak_correct": 119,
+        "pairs": 249,
+        "pair_correct": 92,
+        "instance_accuracy": 0.47791,
+        "pair_success": 0.36948
+      }
+    },
+    "feature_importance": [
+      [
+        "unique_camera_count",
+        0.18889018458090343
+      ],
+      [
+        "unique_camera_step_transitions",
+        0.1768293326131247
+      ],
+      [
+        "frame_count",
+        0.1169518274510366
+      ],
+      [
+        "unique_image_count",
+        0.10753772411795894
+      ],
+      [
+        "cam_n_CAM_BACK",
+        0.0694174892869295
+      ],
+      [
+        "first_cam_CAM_BACK",
+        0.043462261738067894
+      ],
+      [
+        "cam_n_CAM_FRONT",
+        0.04340438685616068
+      ],
+      [
+        "last_cam_CAM_BACK",
+        0.03778012261902665
+      ],
+      [
+        "cam_n_CAM_FRONT_LEFT",
+        0.03502153271971484
+      ],
+      [
+        "first_cam_CAM_FRONT",
+        0.03216598100886865
+      ],
+      [
+        "last_cam_CAM_FRONT",
+        0.032012363567927374
+      ],
+      [
+        "cam_n_CAM_FRONT_RIGHT",
+        0.025225362505664435
+      ],
+      [
+        "last_cam_CAM_FRONT_RIGHT",
+        0.016510904710200395
+      ],
+      [
+        "first_cam_CAM_FRONT_RIGHT",
+        0.013143022766996831
+      ],
+      [
+        "first_cam_CAM_FRONT_LEFT",
+        0.01230769075819611
+      ],
+      [
+        "last_cam_CAM_FRONT_LEFT",
+        0.011040601705276704
+      ],
+      [
+        "cam_n_CAM_BACK_RIGHT",
+        0.009817615396679653
+      ],
+      [
+        "cam_n_CAM_BACK_LEFT",
+        0.008161783126816048
+      ],
+      [
+        "first_cam_CAM_BACK_RIGHT",
+        0.006032584766428995
+      ],
+      [
+        "first_cam_CAM_BACK_LEFT",
+        0.004798675650704402
+      ],
+      [
+        "last_cam_CAM_BACK_RIGHT",
+        0.0047570027124503
+      ],
+      [
+        "last_cam_CAM_BACK_LEFT",
+        0.0047315493408669525
+      ],
+      [
+        "repeated_image_count",
+        0.0
+      ],
+      [
+        "unknown_camera_count",
+        0.0
+      ]
+    ]
+  },
+  "metadata": {
+    "overall": {
+      "instances": 5464,
+      "correct_instances": 3253,
+      "pairs": 2732,
+      "pair_correct": 1044,
+      "equal_frame_pairs": 2367,
+      "equal_frame_pair_correct": 799,
+      "unequal_frame_pairs": 365,
+      "unequal_frame_pair_correct": 245,
+      "pair_score_orders_correct": 1683,
+      "instance_accuracy": 0.59535,
+      "pair_success": 0.38214,
+      "equal_frame_pair_success": 0.33756,
+      "unequal_frame_pair_success": 0.67123
+    },
+    "by_family": {
+      "QF_CROSS_VIEW_RECOVERY": {
+        "instances": 618,
+        "correct_instances": 514,
+        "strong_n": 309,
+        "strong_correct": 309,
+        "weak_n": 309,
+        "weak_correct": 205,
+        "pairs": 309,
+        "pair_correct": 205,
+        "instance_accuracy": 0.83172,
+        "pair_success": 0.66343
+      },
+      "QF_MAP_RELATION": {
+        "instances": 434,
+        "correct_instances": 217,
+        "strong_n": 217,
+        "strong_correct": 66,
+        "weak_n": 217,
+        "weak_correct": 151,
+        "pairs": 217,
+        "pair_correct": 54,
+        "instance_accuracy": 0.5,
+        "pair_success": 0.24885
+      },
+      "QF_MOTION_STATE": {
+        "instances": 1966,
+        "correct_instances": 908,
+        "strong_n": 983,
+        "strong_correct": 414,
+        "weak_n": 983,
+        "weak_correct": 494,
+        "pairs": 983,
+        "pair_correct": 289,
+        "instance_accuracy": 0.46185,
+        "pair_success": 0.294
+      },
+      "QF_SPATIAL_RELATION": {
+        "instances": 1836,
+        "correct_instances": 1269,
+        "strong_n": 918,
+        "strong_correct": 364,
+        "weak_n": 918,
+        "weak_correct": 905,
+        "pairs": 918,
+        "pair_correct": 364,
+        "instance_accuracy": 0.69118,
+        "pair_success": 0.39651
+      },
+      "QF_TEMPORAL_RECOVERY": {
+        "instances": 112,
+        "correct_instances": 96,
+        "strong_n": 56,
+        "strong_correct": 56,
+        "weak_n": 56,
+        "weak_correct": 40,
+        "pairs": 56,
+        "pair_correct": 40,
+        "instance_accuracy": 0.85714,
+        "pair_success": 0.71429
+      },
+      "QF_TEMPORAL_RELATION": {
+        "instances": 498,
+        "correct_instances": 249,
+        "strong_n": 249,
+        "strong_correct": 132,
+        "weak_n": 249,
+        "weak_correct": 117,
+        "pairs": 249,
+        "pair_correct": 92,
+        "instance_accuracy": 0.5,
+        "pair_success": 0.36948
+      }
+    },
+    "feature_importance": [
+      [
+        "unique_camera_count",
+        0.12249784156653439
+      ],
+      [
+        "unique_camera_step_transitions",
+        0.10864462055208367
+      ],
+      [
+        "timestamp_first_last_delta_s",
+        0.10213876530296012
+      ],
+      [
+        "timestamp_span_s",
+        0.09335054928243813
+      ],
+      [
+        "cam_n_CAM_BACK",
+        0.05836221440660272
+      ],
+      [
+        "first_cam_CAM_BACK",
+        0.05354573737205812
+      ],
+      [
+        "last_cam_CAM_BACK",
+        0.046027832955337696
+      ],
+      [
+        "unique_image_count",
+        0.04003339567828293
+      ],
+      [
+        "known_step_count",
+        0.03878258196152533
+      ],
+      [
+        "frame_count",
+        0.03688842904921997
+      ],
+      [
+        "known_timestamp_count",
+        0.0313461401322477
+      ],
+      [
+        "unique_timestamp_count",
+        0.03131306532468088
+      ],
+      [
+        "last_cam_CAM_FRONT",
+        0.03016513044370631
+      ],
+      [
+        "first_cam_CAM_FRONT",
+        0.028319201389071125
+      ],
+      [
+        "cam_n_CAM_FRONT_LEFT",
+        0.021811842388639435
+      ],
+      [
+        "cam_n_CAM_FRONT",
+        0.020858648784843756
+      ],
+      [
+        "step_span",
+        0.020195065875456143
+      ],
+      [
+        "step_first_last_delta",
+        0.019703750985753762
+      ],
+      [
+        "unique_step_count",
+        0.013603215327777878
+      ],
+      [
+        "cam_n_CAM_FRONT_RIGHT",
+        0.011419652244396287
+      ],
+      [
+        "first_cam_CAM_FRONT_RIGHT",
+        0.011285712541685797
+      ],
+      [
+        "last_cam_CAM_FRONT_RIGHT",
+        0.011219642817933941
+      ],
+      [
+        "last_cam_CAM_FRONT_LEFT",
+        0.010497633124764228
+      ],
+      [
+        "first_cam_CAM_FRONT_LEFT",
+        0.010211076584362544
+      ],
+      [
+        "cam_n_CAM_BACK_LEFT",
+        0.006189060261038821
+      ],
+      [
+        "first_cam_CAM_BACK_RIGHT",
+        0.005436639498784024
+      ],
+      [
+        "last_cam_CAM_BACK_RIGHT",
+        0.004813346100248277
+      ],
+      [
+        "cam_n_CAM_BACK_RIGHT",
+        0.004526963064893699
+      ],
+      [
+        "last_cam_CAM_BACK_LEFT",
+        0.0034959267078378967
+      ],
+      [
+        "first_cam_CAM_BACK_LEFT",
+        0.0033163182748344395
+      ],
+      [
+        "repeated_image_count",
+        0.0
+      ],
+      [
+        "unknown_camera_count",
+        0.0
+      ]
+    ]
+  }
+}

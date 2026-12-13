@@ -1,0 +1,40 @@
+graph_glob: "../driveanswer_stage1_v2_output/graphs/*.json"
+output_dir: "driveanswer_world_truth_output"
+
+window_length: 5
+stationary_speed_mps: 0.30
+minimum_displacement_m: 0.50
+toward_distance_change_m: -0.50
+away_distance_change_m: 0.50
+
+tau_long_m: 1.50
+tau_lat_m: 1.00
+near_distance_m: 10.0
+minimum_relation_change_m: 0.75
+
+lane_nearest_threshold_m: 4.0
+lane_heading_threshold_deg: 45.0
+lane_boundary_tolerance_m: 0.25
+
+traffic_light_min_pixel_height: 12
+traffic_light_min_pixel_width: 6
+
+schema:
+  node_type_keys: ["type", "node_type", "label"]
+  node_id_keys: ["id", "token", "node_id"]
+  edge_type_keys: ["type", "relation", "edge_type", "label"]
+  source_keys: ["source", "src", "from"]
+  target_keys: ["target", "dst", "to"]
+
+  agent_state_types: ["AgentState", "agent_state"]
+  ego_state_types: ["EgoVehicle", "EgoState", "ego_state"]
+  track_types: ["Track", "track"]
+  map_region_types: ["MapRegion", "Lane", "LaneConnector", "map_region"]
+  sensor_observation_types: ["SensorObservation", "sensor_observation"]
+  traffic_light_types: ["TrafficLight", "traffic_light", "traffic_light_object"]
+
+  next_state_relations: ["next_state", "next"]
+  state_of_relations: ["state_of", "instance_of"]
+  observed_in_relations: ["observed_in"]
+  inside_relations: ["inside"]
+  near_map_relations: ["near_map_element"]

@@ -1,0 +1,78 @@
+{
+  "protocol": "Qwen seven-family tracked-grounding prompt; same Qwen training processor; strict JSON answer accuracy",
+  "scope": "answer/sufficiency ONLY; provisional grounding scorer must be run separately; no verified causal reasoning gold",
+  "overall": {
+    "strong_n": 2907,
+    "strong_correct": 2103,
+    "valid_json": 5678,
+    "weak_n": 2907,
+    "weak_correct": 2827,
+    "pairs": 2907,
+    "pair_correct": 2047
+  },
+  "by_family": {
+    "QF_EVIDENCE_CONDITIONED_DECISION": {
+      "strong_n": 179,
+      "strong_correct": 0,
+      "valid_json": 358,
+      "weak_n": 179,
+      "weak_correct": 179,
+      "pairs": 179,
+      "pair_correct": 0
+    },
+    "QF_CROSS_VIEW_RECOVERY": {
+      "strong_n": 309,
+      "strong_correct": 309,
+      "valid_json": 618,
+      "weak_n": 309,
+      "weak_correct": 309,
+      "pairs": 309,
+      "pair_correct": 309
+    },
+    "QF_TEMPORAL_RELATION": {
+      "strong_n": 249,
+      "strong_correct": 3,
+      "valid_json": 362,
+      "weak_n": 249,
+      "weak_correct": 246,
+      "pairs": 249,
+      "pair_correct": 2
+    },
+    "QF_SPATIAL_RELATION": {
+      "strong_n": 914,
+      "strong_correct": 843,
+      "valid_json": 1828,
+      "weak_n": 914,
+      "weak_correct": 881,
+      "pairs": 914,
+      "pair_correct": 818
+    },
+    "QF_MOTION_STATE": {
+      "strong_n": 982,
+      "strong_correct": 765,
+      "valid_json": 1964,
+      "weak_n": 982,
+      "weak_correct": 949,
+      "pairs": 982,
+      "pair_correct": 740
+    },
+    "QF_MAP_RELATION": {
+      "strong_n": 217,
+      "strong_correct": 126,
+      "valid_json": 434,
+      "weak_n": 217,
+      "weak_correct": 206,
+      "pairs": 217,
+      "pair_correct": 121
+    },
+    "QF_TEMPORAL_RECOVERY": {
+      "strong_n": 57,
+      "strong_correct": 57,
+      "valid_json": 114,
+      "weak_n": 57,
+      "weak_correct": 57,
+      "pairs": 57,
+      "pair_correct": 57
+    }
+  }
+}

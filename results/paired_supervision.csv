@@ -1,0 +1,17 @@
+model,comparison,metric,delta_pp,lo_pp,hi_pp,gain,loss,p,holm_p_16
+Gemma,full vs zero-shot,strong,5.0,-7.142857142857142,17.5,4,2,0.6875,1.0
+Gemma,full vs zero-shot,control,2.5,-12.195121951219512,17.5,5,4,1.0,1.0
+Gemma,full vs zero-shot,weak,60.0,45.94594594594595,74.35897435897436,24,0,1.1920928955078125e-07,1.6689300537109375e-06
+Gemma,full vs zero-shot,joint,52.5,35.13513513513514,69.23076923076923,22,1,5.7220458984375e-06,7.43865966796875e-05
+Gemma,full vs strong/control,strong,-2.5,-7.900071123755328,0.0,0,1,1.0,1.0
+Gemma,full vs strong/control,control,-5.0,-12.5,0.0,0,2,0.5,1.0
+Gemma,full vs strong/control,weak,87.5,76.92307692307693,97.2972972972973,35,0,5.820766091346741e-11,9.313225746154785e-10
+Gemma,full vs strong/control,joint,70.0,56.09756097560976,82.92682926829268,28,0,7.450580596923828e-09,1.1175870895385742e-07
+Qwen,full vs zero-shot,strong,5.0,0.0,12.82051282051282,2,0,0.5,1.0
+Qwen,full vs zero-shot,control,5.0,0.0,12.82051282051282,2,0,0.5,1.0
+Qwen,full vs zero-shot,weak,10.0,2.4390243902439024,20.0,4,0,0.125,1.0
+Qwen,full vs zero-shot,joint,12.5,2.7009246088193475,23.684210526315788,5,0,0.0625,0.625
+Qwen,full vs strong/control,strong,0.0,0.0,0.0,0,0,1.0,1.0
+Qwen,full vs strong/control,control,0.0,0.0,0.0,0,0,1.0,1.0
+Qwen,full vs strong/control,weak,32.5,18.6046511627907,47.368421052631575,13,0,0.000244140625,0.0029296875
+Qwen,full vs strong/control,joint,30.0,16.27906976744186,44.73684210526316,12,0,0.00048828125,0.00537109375

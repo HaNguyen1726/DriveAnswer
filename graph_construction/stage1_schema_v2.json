@@ -1,0 +1,15 @@
+{
+  "schema_version": "driveanswer-stage1-v2",
+  "node_types": ["Scene","Sample","CameraFrame","EgoState","AgentTrack","AgentState","MapRegion","ObservationConfiguration","ObservationSupport"],
+  "entity_roles": ["DYNAMIC_AGENT","STATIC_OR_MOVABLE_OBJECT"],
+  "layers": {
+    "L1": ["contains_sample","has_frame","has_ego_state","has_agent_state","state_of","next_state"],
+    "L2A": ["ahead_of","behind","left_of","right_of","near","same_lane_as"],
+    "L2B": ["inside","near_map_element"],
+    "L3": ["observed_in","partially_observed_in","temporally_observed_in","cross_view_observed_in"]
+  },
+  "reserved_not_populated_v2": ["approaching_map_element","controls","connected_to","occluded_in","outside_view_in"],
+  "observability": ["OBSERVABLE","PARTIALLY_OBSERVABLE","AMBIGUOUS","UNAVAILABLE"],
+  "support_mechanisms": ["DIRECT","TEMPORAL","CROSS_VIEW","MAP_METADATA"],
+  "failure_causes": ["BOUNDARY_CLIPPED","OCCLUDED","TRUNCATED","TOO_SMALL","BLURRED","OUTSIDE_VIEW","MISSING_TIME","IDENTITY_AMBIGUITY","CONFLICTING_VIEWS","UNKNOWN"]
+}
